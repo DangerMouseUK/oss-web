@@ -25,7 +25,7 @@
   <meta property="og:image:alt" content="oss-client flying in the bundled zone: two ships among green prizes, with the ship list, radar and energy bar on screen">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="stylesheet" href="/styles.css?v=2">
+  <link rel="stylesheet" href="/styles.css?v=3">
   <script src="/site.js?v=1" defer></script>
 </head>
 <body>
@@ -39,6 +39,7 @@
       </a>
       <nav aria-label="Sections">
         <ul>
+          <li><a href="#download">Download</a></li>
           <li><a href="#play">Play</a></li>
           <li><a href="#zone">Run a zone</a></li>
           <li><a href="#build">Build on it</a></li>
@@ -73,7 +74,8 @@
               software that is still running.
             </p>
             <div class="cta">
-              <a class="btn btn-primary" href="#play">Fly it <span aria-hidden="true">→</span></a>
+              <a class="btn btn-primary" href="#download">Download <span aria-hidden="true">→</span></a>
+              <a class="btn" href="#play">Fly it</a>
               <a class="btn" href="#zone">Run a zone</a>
               <a class="btn btn-ghost" href="#repos">Read the source</a>
             </div>
@@ -97,10 +99,94 @@
       </div>
     </section>
 
+    <section id="download">
+      <div class="wrap">
+        <header class="sec-head" data-reveal>
+          <p class="kicker"><b>01</b> Download</p>
+          <h2>Ready to run, no toolchain needed</h2>
+          <p class="section-lede">
+            From 0.1.0-dev8, every release comes with the programs built for Windows, macOS and
+            Linux. Each one is a download from its repository's releases page on GitHub: unpack
+            it and run it.
+          </p>
+        </header>
+        <div class="cards two downloads" data-reveal>
+          <article class="card">
+            <p class="card-tag">Client</p>
+            <h3>The game client</h3>
+            <p>Log in to a zone and fly, or practise offline. Unpack the whole archive and keep its
+              <code>assets</code> folder beside the program, which reads its graphics and sounds
+              from there.</p>
+            <ul class="chips" aria-label="Platforms">
+              <li>Windows x64</li>
+              <li>macOS Apple Silicon</li>
+              <li>Linux x64</li>
+            </ul>
+            <a class="more" href="https://github.com/DangerMouseUK/oss-client/releases">oss-client releases <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="card">
+            <p class="card-tag">Bot</p>
+            <h3>The headless bot</h3>
+            <p>A client with no window, for checking a zone or putting load on one. It is its own
+              archive, <code>oss-bot</code>, on the client's releases page.</p>
+            <ul class="chips" aria-label="Platforms">
+              <li>Windows x64</li>
+              <li>macOS Apple Silicon</li>
+              <li>Linux x64</li>
+            </ul>
+            <a class="more" href="https://github.com/DangerMouseUK/oss-client/releases">oss-client releases <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="card">
+            <p class="card-tag">Server</p>
+            <h3>The zone server</h3>
+            <p>Run it with no arguments and it serves its bundled zone on UDP port 5000. The
+              archive also carries <code>oss-biller</code>, a small account database for a zone
+              that wants one.</p>
+            <ul class="chips" aria-label="Platforms">
+              <li>Windows x64</li>
+              <li>macOS Apple Silicon</li>
+              <li>Linux x64</li>
+            </ul>
+            <a class="more" href="https://github.com/DangerMouseUK/oss-server/releases">oss-server releases <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="card">
+            <p class="card-tag">Conformance</p>
+            <h3>The conformance tool</h3>
+            <p><code>oss-conformance</code> checks a SubSpace client, server, bot or library,
+              written in any language, against the protocol.</p>
+            <ul class="chips" aria-label="Platforms">
+              <li>Windows x64</li>
+              <li>macOS Apple Silicon</li>
+              <li>Linux x64</li>
+            </ul>
+            <a class="more" href="https://github.com/DangerMouseUK/oss-core/releases">oss-core releases <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <aside class="status todo prerelease" data-reveal>
+          <h3><span class="led" aria-hidden="true"></span>These are development builds</h3>
+          <p>Every download so far is a <strong>pre-release</strong>: early, changing from one
+            build to the next, and certain to have bugs. When you find one, please report it in
+            the GitHub issues of the repository the program came from —
+            <a href="https://github.com/DangerMouseUK/oss-client/issues">client and bot</a> ·
+            <a href="https://github.com/DangerMouseUK/oss-server/issues">server</a> ·
+            <a href="https://github.com/DangerMouseUK/oss-core/issues">conformance tool</a>.
+            A security problem goes privately instead; <a href="#contribute">Contribute</a> says how.</p>
+          <p>The programs are not code-signed yet, so Windows and macOS may warn you before the
+            first run. Each releases page lists a <code>SHA256SUMS.txt</code> to check your download
+            against. There is no build for Intel Macs.</p>
+        </aside>
+        <p class="fine downloads-alt">
+          Rather build it yourself? Everything here also builds from source with a Rust toolchain —
+          <a href="#play">the client</a>, <a href="#zone">the server</a> and
+          <a href="#build">the conformance tool</a> each say how.
+        </p>
+      </div>
+    </section>
+
     <section id="repos" class="band">
       <div class="wrap">
         <header class="sec-head" data-reveal>
-          <p class="kicker"><b>01</b> Source</p>
+          <p class="kicker"><b>02</b> Source</p>
           <h2>Three repositories, one game</h2>
           <p class="section-lede">
             The split is deliberate. The core is MIT so that anyone's bot, tool or alternative
@@ -151,11 +237,15 @@
     <section id="play">
       <div class="wrap split">
         <div data-reveal>
-          <p class="kicker"><b>02</b> Play</p>
-          <h2>Clone two repositories and fly</h2>
+          <p class="kicker"><b>03</b> Play</p>
+          <h2>Download it and fly — or build it yourself</h2>
           <p>
-            The client uses the shared crates as a <strong>sibling checkout</strong>, so clone
-            both and run it. You need a Rust toolchain (1.88 or newer).
+            The quickest way in is the client from <a href="#download">Download</a>: unpack it and
+            run <code>oss-client</code>.
+          </p>
+          <p>
+            To build it from source instead, you need a Rust toolchain (1.88 or newer). The client
+            uses the shared crates as a <strong>sibling checkout</strong>, so clone both and run it:
           </p>
           <div class="term" data-copy>
             <div class="term-bar"><span>Shell</span></div>
@@ -165,19 +255,19 @@
 <span class="ln">cargo run --release -p oss-client</span></code></pre>
           </div>
           <p>
-            That opens the login screen: zone, name, password, arena, ship. <kbd>F3</kbd> is the
+            Either way, it opens on the login screen: zone, name, password, arena, ship. <kbd>F3</kbd> is the
             zone browser, <kbd>F5</kbd> the offline sandbox. The keys are Continuum's, so a
             returning player already has them in their hands, and <kbd>F1</kbd> in the game lists
             them — yours, if you have changed any. Joining a zone of your own? It prints the
             password you need when it starts — see <a href="#zone">Run a zone</a>.
           </p>
-          <p>No zone to hand? Fly on your own:</p>
+          <p>No zone to hand? Fly on your own: start the program with <code>--sandbox</code>, or from source:</p>
           <div class="term" data-copy>
             <div class="term-bar"><span>Shell</span></div>
             <pre><code><span class="ln">cargo run --release -p oss-client -- --sandbox</span></code></pre>
           </div>
           <p class="fine">
-            Graphics and sounds come bundled, so it plays from a fresh clone. Already have
+            Graphics and sounds come bundled, so it plays from the download or a fresh clone. Already have
             Continuum? <code>--continuum-dir</code> uses your own instead. The client contacts no directory server you have not configured.
             <a href="https://github.com/DangerMouseUK/oss-client/blob/main/docs/playing.md">Keys, chat, macros and replays →</a>
           </p>
@@ -204,12 +294,16 @@
     <section id="zone" class="band">
       <div class="wrap split reverse">
         <div data-reveal>
-          <p class="kicker"><b>03</b> Run a zone</p>
+          <p class="kicker"><b>04</b> Run a zone</p>
           <h2>One command, and you are a zone</h2>
           <p>
             With no arguments, <code>oss-server</code> runs its bundled zone — the ASSS 1.4.4
             sample zone, compiled into the binary — on UDP port 5000, with the ping port on 5001.
-            You are now a zone. The server needs Rust 1.89 or newer.
+            You are now a zone.
+          </p>
+          <p>
+            Take the server from <a href="#download">Download</a> and run it, or build it from
+            source, which needs Rust 1.89 or newer:
           </p>
           <div class="term" data-copy>
             <div class="term-bar"><span>Shell</span></div>
@@ -225,8 +319,9 @@
             directory keeps it in <code>conf/passwd.conf</code>; the bundled zone, which writes nothing, makes
             a new one every time it starts. <code>--zone-password &lt;pw&gt;</code> sets your own instead.
           </p>
-          <p>Already run a zone? Point it at your directory, unchanged. <code>cargo run --release</code>
-            leaves the binary at <code>target/release/oss-server</code>:</p>
+          <p>Already run a zone? Point it at your directory, unchanged. The program is in the
+            download, or at <code>target/release/oss-server</code> once <code>cargo run --release</code>
+            has built it:</p>
           <div class="term" data-copy>
             <div class="term-bar"><span>Shell</span></div>
             <pre><code><span class="cm"># run an ASSS-style zone directory</span>
@@ -268,7 +363,7 @@
     <section id="build">
       <div class="wrap">
         <header class="sec-head" data-reveal>
-          <p class="kicker"><b>04</b> Build on it</p>
+          <p class="kicker"><b>05</b> Build on it</p>
           <h2>A core with no game loop and no window</h2>
           <p class="section-lede">
             <code>oss-core</code> has no game loop and no window. It is what you reach for when you
@@ -295,7 +390,7 @@
             <h3>Check your own implementation</h3>
             <p>The conformance suite drives anything that speaks a line-based stdin/stdout
               protocol, in any language — and can stand in as a zone or a client to check live
-              software.</p>
+              software. Take it ready to run from <a href="#download">Download</a>, or from source:</p>
             <div class="term" data-copy>
               <div class="term-bar"><span>Shell</span></div>
               <pre><code><span class="ln">cargo run --release -p oss-conformance -- vectors -- python3 my_adapter.py</span>
@@ -319,7 +414,7 @@
     <section id="evidence" class="band">
       <div class="wrap">
         <header class="sec-head" data-reveal>
-          <p class="kicker"><b>05</b> Evidence</p>
+          <p class="kicker"><b>06</b> Evidence</p>
           <h2>Why you would trust it</h2>
           <p class="section-lede">The project's habit is that a claim names its evidence. These are the ones worth checking first.</p>
         </header>
@@ -376,7 +471,7 @@
     <section id="status">
       <div class="wrap">
         <header class="sec-head" data-reveal>
-          <p class="kicker"><b>06</b> Status</p>
+          <p class="kicker"><b>07</b> Status</p>
           <h2>What works, and what does not</h2>
         </header>
         <div class="status-grid">
@@ -455,11 +550,9 @@
           <article class="status todo" data-reveal>
             <h3><span class="led" aria-hidden="true"></span>Not done yet</h3>
             <ul class="todo-list">
-              <li><strong>Something to download.</strong> Each repository has a workflow that turns a
-                version tag into binaries for Linux, Windows and Apple Silicon macOS with checksums, and
-                the server has a container image. But no version tag has ever been pushed, so no release
-                has been built and no image has been published, and nothing is on crates.io.
-                <strong>Building from source is still the only way in.</strong></li>
+              <li><strong>A stable release.</strong> The <a href="#download">downloads</a> are
+                development builds, published as pre-releases, and none of them is signed yet. The
+                server's container image is not published to a registry, and nothing is on crates.io.</li>
               <li><strong>A browser build.</strong> The renderer is kept WebGPU-compatible and the
                 core crates build for WebAssembly, but the client is not built or tested there.</li>
               <li><strong>A crowd.</strong> It has been played against the original server software
@@ -480,7 +573,7 @@
 
     <section id="contribute" class="band contribute">
       <div class="wrap" data-reveal>
-        <p class="kicker center"><b>07</b> Contribute</p>
+        <p class="kicker center"><b>08</b> Contribute</p>
         <h2>Bring a difference you can show</h2>
         <p>
           Issues and pull requests are welcome. The most useful thing you can bring is a

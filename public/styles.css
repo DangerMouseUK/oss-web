@@ -376,6 +376,11 @@ figcaption code, figcaption kbd { font-size: .85em; }
 .todo-list li:first-child { border-top: 0; padding-top: 0; }
 .todo-list li:last-child { padding-bottom: 0; }
 
+/* download */
+.downloads .chips { margin: .2em 0 1.4em; }
+.prerelease { margin-top: 20px; }
+.downloads-alt { margin: 28px 0 0; }
+
 /* ---------- contribute ---------- */
 .contribute { text-align: center; overflow: clip; isolation: isolate; padding: 128px 0; }
 .contribute::before {
