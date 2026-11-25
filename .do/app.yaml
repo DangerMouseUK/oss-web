@@ -23,10 +23,12 @@ static_sites:
     index_document: index.html
     error_document: 404.html
 
-# osubspace.com is the address. ossubspace.com was the first one and is kept,
-# but Cloudflare redirects it (and both www names) to https://osubspace.com/
-# before a request reaches the app; see the README. Editing this file does not
-# change the live app: paste it into the App Spec editor, or `doctl apps update`.
+# osubspace.com is the address. ossubspace.com was the first one and is kept.
+# App Platform redirect rules on the app, set in the control panel rather than
+# here, send ossubspace.com, www.ossubspace.com and www.osubspace.com to
+# https://osubspace.com (301, path and query kept); see the README. Editing this
+# file does not change the live app: paste it into the App Spec editor, or run
+# `doctl apps update`.
 domains:
   - domain: osubspace.com
     type: PRIMARY

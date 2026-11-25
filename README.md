@@ -82,7 +82,12 @@ until the cache expires or is purged. Read the change before pushing it, not aft
 2. Check the app's default `*.ondigitalocean.app` address serves the page.
 3. Add the custom domain `osubspace.com` to the app (the spec already lists it) and choose
    *"I'll manage my domain"*: DNS is at Cloudflare, not DigitalOcean. The spec also lists
-   `ossubspace.com`, the site's first address, which is kept and redirected (below).
+   `ossubspace.com`, the site's first address, which is kept and redirected.
+4. Add App Platform redirect rules on the app sending `www.osubspace.com`, `ossubspace.com`
+   and `www.ossubspace.com` straight to `https://osubspace.com` (301, HTTPS, path and query
+   kept), so there is one canonical address and no chain of redirects. They are set in the
+   control panel, not in the spec. `ossubspace.com` was the address the site was first
+   announced at; keep the domain renewed so those links keep working.
 
 **Cloudflare** (registrar, DNS and proxy):
 
@@ -93,10 +98,8 @@ until the cache expires or is purged. Read the change before pushing it, not aft
    it. Then switch both to **Proxied (orange cloud)**.
 3. SSL/TLS mode: **Full (strict)**. App Platform has a valid certificate for the domain, so
    strict works, and anything weaker invites redirect loops or an unverified hop.
-4. Add Redirect Rules sending `www.osubspace.com/*`, `ossubspace.com/*` and
-   `www.ossubspace.com/*` straight to `https://osubspace.com/${1}` (301), so there is one
-   canonical address and no chain of redirects. `ossubspace.com` was the address the site
-   was first announced at; keep the domain renewed so those links keep working.
+4. No Redirect Rules here: the redirects are App Platform rules on the app (above). A
+   Cloudflare rule as well would add a second hop, or fight the app's.
 5. Optional: *Always Use HTTPS* on, and HSTS once you are sure HTTPS is staying.
 
 **Purge the cache after replacing a file in place.** A proxied response leaves Cloudflare
