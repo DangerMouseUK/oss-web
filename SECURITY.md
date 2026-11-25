@@ -21,7 +21,7 @@ report it privately anyway — deciding that is our job.
 
 - **The Content-Security-Policy** in each page's `<head>`, which is what
   enforces the no-third-party-requests rule. A way around it is worth reporting.
-- **Anything that could get content onto `ossubspace.com`** that the maintainer
+- **Anything that could get content onto `osubspace.com`** that the maintainer
   did not put there, including by way of this repository or its deployment.
 - **Anything served from the site that harms a visitor.**
 

@@ -1,4 +1,4 @@
-# Open SubSpace - https://ossubspace.com/
+# Open SubSpace - https://osubspace.com/
 #
 # Plain ASCII on purpose. A .txt file is often served without a charset, and
 # a reporter should not have to guess at mojibake in the file that tells them
@@ -15,7 +15,7 @@
 Contact: https://github.com/DangerMouseUK/oss-web/security/advisories/new
 Expires: 2027-11-15T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://ossubspace.com/.well-known/security.txt
+Canonical: https://osubspace.com/.well-known/security.txt
 Policy: https://github.com/DangerMouseUK/oss-web/blob/main/SECURITY.md
 
 # The site is a hand-written static site: no backend, no database, no

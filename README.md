@@ -1,6 +1,6 @@
 # oss-web
 
-The website for **Open SubSpace** — [ossubspace.com](https://ossubspace.com).
+The website for **Open SubSpace** — [osubspace.com](https://osubspace.com).
 
 Open SubSpace is the 1997 space shooter SubSpace written again in Rust, from the wire
 protocol up. The code lives in three repositories; this one is only the website, kept in
@@ -80,8 +80,9 @@ until the cache expires or is purged. Read the change before pushing it, not aft
    source directory, so left blank it reports *"No components detected"*. It should then
    offer a **Static Site** with no build command.
 2. Check the app's default `*.ondigitalocean.app` address serves the page.
-3. Add the custom domain `ossubspace.com` to the app (the spec already lists it) and choose
-   *"I'll manage my domain"*: DNS is at Cloudflare, not DigitalOcean.
+3. Add the custom domain `osubspace.com` to the app (the spec already lists it) and choose
+   *"I'll manage my domain"*: DNS is at Cloudflare, not DigitalOcean. The spec also lists
+   `ossubspace.com`, the site's first address, which is kept and redirected (below).
 
 **Cloudflare** (registrar, DNS and proxy):
 
@@ -92,8 +93,10 @@ until the cache expires or is purged. Read the change before pushing it, not aft
    it. Then switch both to **Proxied (orange cloud)**.
 3. SSL/TLS mode: **Full (strict)**. App Platform has a valid certificate for the domain, so
    strict works, and anything weaker invites redirect loops or an unverified hop.
-4. Add a Redirect Rule sending `www.ossubspace.com/*` to `https://ossubspace.com/${1}`
-   (301), so there is one canonical address.
+4. Add Redirect Rules sending `www.osubspace.com/*`, `ossubspace.com/*` and
+   `www.ossubspace.com/*` straight to `https://osubspace.com/${1}` (301), so there is one
+   canonical address and no chain of redirects. `ossubspace.com` was the address the site
+   was first announced at; keep the domain renewed so those links keep working.
 5. Optional: *Always Use HTTPS* on, and HSTS once you are sure HTTPS is staying.
 
 **Purge the cache after replacing a file in place.** A proxied response leaves Cloudflare
@@ -101,7 +104,7 @@ with a 24-hour edge TTL, so when a deploy changes a file that keeps its path —
 `styles.css`, a screenshot — the edge goes on serving the old bytes long after App Platform
 has the new ones. The page's HTML updates and the asset it points at does not, which looks
 like a deploy that half worked. *Caching → Configuration → Purge Cache → Custom Purge*, with
-the full URL: `https://ossubspace.com/favicon.svg`. A file at a path that did not exist
+the full URL: `https://osubspace.com/favicon.svg`. A file at a path that did not exist
 before needs no purge, there being nothing cached to serve. Browsers that already hold the
 old copy keep it for up to four hours on top of that, so hard-reload to check your own.
 
