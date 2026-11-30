@@ -103,12 +103,12 @@
       <div class="wrap">
         <header class="sec-head" data-reveal>
           <p class="kicker"><b>01</b> Download</p>
-          <h2>Ready to run from 0.1.0-dev9, no toolchain needed</h2>
+          <h2>Ready to run from 0.1.0-dev10, no toolchain needed</h2>
           <p class="section-lede">
-            The programs, ready to run on Windows, macOS and Linux, arrive with the next development
-            build, 0.1.0-dev9. Each one will be a download from its repository's releases page on
-            GitHub: unpack it and run it. Until then, everything builds from source, and the end of
-            this section says how.
+            The programs, ready to run on Windows, macOS and Linux, are available now, starting with
+            the development build 0.1.0-dev10. Each one is a download from its repository's releases
+            page on GitHub, published as a pre-release: unpack it and run it. Everything also builds
+            from source, and the end of this section says how.
           </p>
         </header>
         <div class="cards two downloads" data-reveal>
@@ -165,7 +165,7 @@
         </div>
         <aside class="status todo prerelease" data-reveal>
           <h3><span class="led" aria-hidden="true"></span>These are development builds</h3>
-          <p>Every download, from 0.1.0-dev9 on, is a <strong>pre-release</strong>: early, changing from one
+          <p>Every download, from 0.1.0-dev10 on, is a <strong>pre-release</strong>: early, changing from one
             build to the next, and certain to have bugs. When you find one, please report it in
             the GitHub issues of the repository the program came from —
             <a href="https://github.com/DangerMouseUK/oss-client/issues">client and bot</a> ·
@@ -173,7 +173,7 @@
             <a href="https://github.com/DangerMouseUK/oss-core/issues">conformance tool</a>.
             A security problem goes privately instead; <a href="#contribute">Contribute</a> says how.</p>
           <p>The programs are not code-signed yet, so Windows and macOS may warn you before the
-            first run. Once the downloads are out, each releases page will list a
+            first run. Each releases page lists a
             <code>SHA256SUMS.txt</code> to check your download against. There is no build for Intel Macs.</p>
         </aside>
         <p class="fine downloads-alt">
@@ -391,8 +391,8 @@
             <h3>Check your own implementation</h3>
             <p>The conformance suite drives anything that speaks a line-based stdin/stdout
               protocol, in any language — and can stand in as a zone or a client to check live
-              software. Take it ready to run from <a href="#download">Download</a> once 0.1.0-dev9
-              is out, or from source:</p>
+              software. Take it ready to run from <a href="#download">Download</a>, or build it
+              from source:</p>
             <div class="term" data-copy>
               <div class="term-bar"><span>Shell</span></div>
               <pre><code><span class="ln">cargo run --release -p oss-conformance -- vectors -- python3 my_adapter.py</span>
@@ -553,7 +553,7 @@
             <h3><span class="led" aria-hidden="true"></span>Not done yet</h3>
             <ul class="todo-list">
               <li><strong>A stable release.</strong> The <a href="#download">downloads</a>, from
-                0.1.0-dev9 on, are development builds, published as pre-releases, and none of them is
+                0.1.0-dev10 on, are development builds, published as pre-releases, and none of them is
                 signed yet. The server's container image is not published to a registry, and nothing is on crates.io.</li>
               <li><strong>A browser build.</strong> The renderer is kept WebGPU-compatible and the
                 core crates build for WebAssembly, but the client is not built or tested there.</li>
