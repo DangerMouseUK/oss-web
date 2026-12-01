@@ -123,7 +123,7 @@
               <li>macOS Apple Silicon</li>
               <li>Linux x64</li>
             </ul>
-            <a class="more" href="https://github.com/DangerMouseUK/oss-client/releases">oss-client releases <span aria-hidden="true">↗</span></a>
+            <a class="more" href="https://github.com/osubspace/oss-client/releases">oss-client releases <span aria-hidden="true">↗</span></a>
           </article>
           <article class="card">
             <p class="card-tag">Bot</p>
@@ -135,7 +135,7 @@
               <li>macOS Apple Silicon</li>
               <li>Linux x64</li>
             </ul>
-            <a class="more" href="https://github.com/DangerMouseUK/oss-client/releases">oss-client releases <span aria-hidden="true">↗</span></a>
+            <a class="more" href="https://github.com/osubspace/oss-client/releases">oss-client releases <span aria-hidden="true">↗</span></a>
           </article>
           <article class="card">
             <p class="card-tag">Server</p>
@@ -148,7 +148,7 @@
               <li>macOS Apple Silicon</li>
               <li>Linux x64</li>
             </ul>
-            <a class="more" href="https://github.com/DangerMouseUK/oss-server/releases">oss-server releases <span aria-hidden="true">↗</span></a>
+            <a class="more" href="https://github.com/osubspace/oss-server/releases">oss-server releases <span aria-hidden="true">↗</span></a>
           </article>
           <article class="card">
             <p class="card-tag">Conformance</p>
@@ -160,7 +160,7 @@
               <li>macOS Apple Silicon</li>
               <li>Linux x64</li>
             </ul>
-            <a class="more" href="https://github.com/DangerMouseUK/oss-core/releases">oss-core releases <span aria-hidden="true">↗</span></a>
+            <a class="more" href="https://github.com/osubspace/oss-core/releases">oss-core releases <span aria-hidden="true">↗</span></a>
           </article>
         </div>
         <aside class="status todo prerelease" data-reveal>
@@ -168,9 +168,9 @@
           <p>Every download, from 0.1.0-dev10 on, is a <strong>pre-release</strong>: early, changing from one
             build to the next, and certain to have bugs. When you find one, please report it in
             the GitHub issues of the repository the program came from —
-            <a href="https://github.com/DangerMouseUK/oss-client/issues">client and bot</a> ·
-            <a href="https://github.com/DangerMouseUK/oss-server/issues">server</a> ·
-            <a href="https://github.com/DangerMouseUK/oss-core/issues">conformance tool</a>.
+            <a href="https://github.com/osubspace/oss-client/issues">client and bot</a> ·
+            <a href="https://github.com/osubspace/oss-server/issues">server</a> ·
+            <a href="https://github.com/osubspace/oss-core/issues">conformance tool</a>.
             A security problem goes privately instead; <a href="#contribute">Contribute</a> says how.</p>
           <p>The programs are not code-signed yet, so Windows and macOS may warn you before the
             first run. Each releases page lists a
@@ -199,36 +199,36 @@
         <div class="stack" data-reveal>
           <article class="card repo">
             <header>
-              <h3><a href="https://github.com/DangerMouseUK/oss-client">oss-client</a></h3>
+              <h3><a href="https://github.com/osubspace/oss-client">oss-client</a></h3>
               <span class="tag">GPL-2.0-or-later</span>
             </header>
             <p>The game client. Cross-platform, runs at whatever resolution and refresh rate your
               display has, takes a gamepad, and needs no Continuum install to start. Plus
               <code>oss-session</code> and a headless bot.</p>
-            <span class="more" aria-hidden="true">github.com/DangerMouseUK/oss-client ↗</span>
+            <span class="more" aria-hidden="true">github.com/osubspace/oss-client ↗</span>
           </article>
           <div class="stack-wire" aria-hidden="true">the wire</div>
           <article class="card repo">
             <header>
-              <h3><a href="https://github.com/DangerMouseUK/oss-server">oss-server</a></h3>
+              <h3><a href="https://github.com/osubspace/oss-server">oss-server</a></h3>
               <span class="tag">GPL-2.0-or-later</span>
             </header>
             <p>The zone server. Follows ASSS closely enough to take an existing zone directory and
               run it unchanged — same <code>.conf</code> files, maps, module names and
               <code>?commands</code> — with SubSpace-era and OpenSec clients on one port.</p>
-            <span class="more" aria-hidden="true">github.com/DangerMouseUK/oss-server ↗</span>
+            <span class="more" aria-hidden="true">github.com/osubspace/oss-server ↗</span>
           </article>
           <div class="stack-feeds" aria-hidden="true">both built on</div>
           <article class="card repo repo-core">
             <header>
-              <h3><a href="https://github.com/DangerMouseUK/oss-core">oss-core</a></h3>
+              <h3><a href="https://github.com/osubspace/oss-core">oss-core</a></h3>
               <span class="tag tag-mit">MIT</span>
             </header>
             <div>
               <p>The shared half: packets, transport, map and settings formats, the physics
                 simulation, a bot SDK and a conformance suite anyone can run against their own
                 implementation.</p>
-              <span class="more" aria-hidden="true">github.com/DangerMouseUK/oss-core ↗</span>
+              <span class="more" aria-hidden="true">github.com/osubspace/oss-core ↗</span>
             </div>
           </article>
         </div>
@@ -250,8 +250,8 @@
           </p>
           <div class="term" data-copy>
             <div class="term-bar"><span>Shell</span></div>
-            <pre><code><span class="ln">git clone https://github.com/DangerMouseUK/oss-core</span>
-<span class="ln">git clone https://github.com/DangerMouseUK/oss-client</span>
+            <pre><code><span class="ln">git clone https://github.com/osubspace/oss-core</span>
+<span class="ln">git clone https://github.com/osubspace/oss-client</span>
 <span class="ln">cd oss-client</span>
 <span class="ln">cargo run --release -p oss-client</span></code></pre>
           </div>
@@ -270,7 +270,7 @@
           <p class="fine">
             Graphics and sounds come bundled, so it plays from the download or a fresh clone. Already have
             Continuum? <code>--continuum-dir</code> uses your own instead. The client contacts no directory server you have not configured.
-            <a href="https://github.com/DangerMouseUK/oss-client/blob/main/docs/playing.md">Keys, chat, macros and replays →</a>
+            <a href="https://github.com/osubspace/oss-client/blob/main/docs/playing.md">Keys, chat, macros and replays →</a>
           </p>
         </div>
         <div class="shots" data-reveal>
@@ -308,8 +308,8 @@
           </p>
           <div class="term" data-copy>
             <div class="term-bar"><span>Shell</span></div>
-            <pre><code><span class="ln">git clone https://github.com/DangerMouseUK/oss-core</span>
-<span class="ln">git clone https://github.com/DangerMouseUK/oss-server</span>
+            <pre><code><span class="ln">git clone https://github.com/osubspace/oss-core</span>
+<span class="ln">git clone https://github.com/osubspace/oss-server</span>
 <span class="ln">cd oss-server</span>
 <span class="ln">cargo run --release</span></code></pre>
           </div>
@@ -335,7 +335,7 @@
             <li>SubSpace-era and OpenSec clients on one port. <strong>OpenSec</strong> is this project's own
               transport encryption — X25519 and ChaCha20-Poly1305 — tried first and falling back to the
               SubSpace-era cipher for anything that does not speak it,
-              <a href="https://github.com/DangerMouseUK/oss-core/blob/main/docs/protocol/opensec.md">specified in full</a>.</li>
+              <a href="https://github.com/osubspace/oss-core/blob/main/docs/protocol/opensec.md">specified in full</a>.</li>
             <li><strong>Every negotiated session is encrypted.</strong> The SubSpace-era cipher is the floor
               and nothing automatic goes below it: a peer that asks for an unencrypted session is declined
               rather than answered. Running in the clear is a development setting, off by default, that has
@@ -347,7 +347,7 @@
             <li><code>oss-biller</code>: a small SQLite-backed SSC billing server for private and test zones.</li>
             <li>Deployable: a container image, and a Linux <code>install.sh</code> with a hardened systemd
               unit that runs the zone as an unprivileged service account and starts nothing by itself —
-              <a href="https://github.com/DangerMouseUK/oss-server/blob/main/docs/deployment.md">deployment, and what is checked</a>.
+              <a href="https://github.com/osubspace/oss-server/blob/main/docs/deployment.md">deployment, and what is checked</a>.
               Both build from source; the image is published to no registry yet.</li>
           </ul>
         </div>
@@ -384,7 +384,7 @@
               <pre><code><span class="ln">cargo run -p oss-bot-sdk --example greeter -- \</span>
     127.0.0.1:5000 GreeterBot password</code></pre>
             </div>
-            <a class="more" href="https://github.com/DangerMouseUK/oss-core/blob/main/crates/oss-bot-sdk/examples/greeter.rs">Read greeter.rs →</a>
+            <a class="more" href="https://github.com/osubspace/oss-core/blob/main/crates/oss-bot-sdk/examples/greeter.rs">Read greeter.rs →</a>
           </article>
           <article class="card">
             <p class="card-tag">Conformance</p>
@@ -398,7 +398,7 @@
               <pre><code><span class="ln">cargo run --release -p oss-conformance -- vectors -- python3 my_adapter.py</span>
 <span class="ln">cargo run --release -p oss-conformance -- server 127.0.0.1:5000</span></code></pre>
             </div>
-            <a class="more" href="https://github.com/DangerMouseUK/oss-core/blob/main/docs/conformance.md">The adapter protocol →</a>
+            <a class="more" href="https://github.com/osubspace/oss-core/blob/main/docs/conformance.md">The adapter protocol →</a>
           </article>
         </div>
         <h4 class="list-title">The crates in oss-core</h4>
@@ -437,7 +437,7 @@
               SubSpace-era cipher. A genuine <strong>Continuum 0.40</strong> client logged in and flew on
               <code>oss-server</code>, with Continuum's key exchange supplied by a private module that is
               not in these repositories.</p>
-            <a class="more" href="https://github.com/DangerMouseUK/oss-server/blob/main/docs/interoperability.md">What has connected, and what each run did not cover →</a>
+            <a class="more" href="https://github.com/osubspace/oss-server/blob/main/docs/interoperability.md">What has connected, and what each run did not cover →</a>
           </article>
           <article class="card">
             <p class="card-tag">Simulation</p>
@@ -445,7 +445,7 @@
             <p><code>oss-sim</code> is a fixed-step integer simulation with no floating point, used
               by the client to predict and by the server to validate — so the two cannot drift
               apart into false positives.</p>
-            <a class="more" href="https://github.com/DangerMouseUK/oss-core/blob/main/crates/oss-sim/SETTINGS.md">Every setting it reads, and its source →</a>
+            <a class="more" href="https://github.com/osubspace/oss-core/blob/main/crates/oss-sim/SETTINGS.md">Every setting it reads, and its source →</a>
           </article>
           <article class="card">
             <p class="card-tag">Protocol</p>
@@ -454,9 +454,9 @@
               <em>Partly inferred</em>, <em>Project spec</em>, <em>Observed</em> or <em>Open</em>. Where sources disagree
               the page says so rather than picking quietly. The three encryption eras — SubSpace era,
               Continuum era and OpenSec — are
-              <a href="https://github.com/DangerMouseUK/oss-core/blob/main/docs/protocol/encryption.md">introduced on one page</a>,
+              <a href="https://github.com/osubspace/oss-core/blob/main/docs/protocol/encryption.md">introduced on one page</a>,
               where the SubSpace-era cipher appears under its own name, VIE, after the publisher.</p>
-            <a class="more" href="https://github.com/DangerMouseUK/oss-core/blob/main/docs/protocol/README.md">The protocol docs →</a>
+            <a class="more" href="https://github.com/osubspace/oss-core/blob/main/docs/protocol/README.md">The protocol docs →</a>
           </article>
           <article class="card">
             <p class="card-tag">Performance</p>
@@ -464,7 +464,7 @@
             <p>500 players over a whole map fit the budget. In a <em>crowded</em> 500-player arena
               they cost about 27% of a core with the SubSpace-era cipher and 35% with OpenSec, and the budget does not
               close. That is written down rather than rounded away.</p>
-            <a class="more" href="https://github.com/DangerMouseUK/oss-server/blob/main/docs/performance.md">Method, machine and control runs →</a>
+            <a class="more" href="https://github.com/osubspace/oss-server/blob/main/docs/performance.md">Method, machine and control runs →</a>
           </article>
         </div>
       </div>
@@ -562,10 +562,10 @@
                 turn a client away on their own account policies.</li>
               <li><strong>A stable API.</strong> Everything is 0.1.x and moves when the evidence
                 says it should.
-                <a href="https://github.com/DangerMouseUK/oss-core/blob/main/docs/protocol/opensec.md">OpenSec</a>
+                <a href="https://github.com/osubspace/oss-core/blob/main/docs/protocol/opensec.md">OpenSec</a>
                 has not yet had an external cryptographic review. If you are minded to give it one, the
                 spec is complete and
-                <a href="https://github.com/DangerMouseUK/oss-core/blob/main/SECURITY.md">oss-core's security policy</a>
+                <a href="https://github.com/osubspace/oss-core/blob/main/SECURITY.md">oss-core's security policy</a>
                 says how to report what you find.</li>
             </ul>
           </article>
@@ -584,17 +584,17 @@
           the evidence behind it.
         </p>
         <div class="cta center">
-          <a class="btn btn-primary" href="https://github.com/DangerMouseUK/oss-client/issues">Client issues <span aria-hidden="true">↗</span></a>
-          <a class="btn" href="https://github.com/DangerMouseUK/oss-server/issues">Server issues <span aria-hidden="true">↗</span></a>
-          <a class="btn" href="https://github.com/DangerMouseUK/oss-core/issues">Core issues <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-primary" href="https://github.com/osubspace/oss-client/issues">Client issues <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="https://github.com/osubspace/oss-server/issues">Server issues <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="https://github.com/osubspace/oss-core/issues">Core issues <span aria-hidden="true">↗</span></a>
         </div>
         <p class="fine">
           <strong>Found a security problem? Please do not open an issue.</strong> Each repository takes
           private reports through GitHub's advisory form, and each says what it considers in scope:
-          <a href="https://github.com/DangerMouseUK/oss-client/blob/main/SECURITY.md">client</a> ·
-          <a href="https://github.com/DangerMouseUK/oss-server/blob/main/SECURITY.md">server</a> ·
-          <a href="https://github.com/DangerMouseUK/oss-core/blob/main/SECURITY.md">core</a> ·
-          <a href="https://github.com/DangerMouseUK/oss-web/blob/main/SECURITY.md">this website</a>.
+          <a href="https://github.com/osubspace/oss-client/blob/main/SECURITY.md">client</a> ·
+          <a href="https://github.com/osubspace/oss-server/blob/main/SECURITY.md">server</a> ·
+          <a href="https://github.com/osubspace/oss-core/blob/main/SECURITY.md">core</a> ·
+          <a href="https://github.com/osubspace/oss-web/blob/main/SECURITY.md">this website</a>.
         </p>
       </div>
     </section>
@@ -609,32 +609,32 @@
             <span>Open SubSpace</span>
           </a>
           <p>
-            Code: <a href="https://github.com/DangerMouseUK/oss-core/blob/main/LICENSE">MIT</a> (oss-core) and
-            <a href="https://github.com/DangerMouseUK/oss-client/blob/main/LICENSE">GPL-2.0-or-later</a> (oss-client, oss-server).
+            Code: <a href="https://github.com/osubspace/oss-core/blob/main/LICENSE">MIT</a> (oss-core) and
+            <a href="https://github.com/osubspace/oss-client/blob/main/LICENSE">GPL-2.0-or-later</a> (oss-client, oss-server).
             The source of this website is at
-            <a href="https://github.com/DangerMouseUK/oss-web">github.com/DangerMouseUK/oss-web</a>.
+            <a href="https://github.com/osubspace/oss-web">github.com/osubspace/oss-web</a>.
             A security problem with the site itself goes to
-            <a href="https://github.com/DangerMouseUK/oss-web/blob/main/SECURITY.md">its security policy</a>
+            <a href="https://github.com/osubspace/oss-web/blob/main/SECURITY.md">its security policy</a>
             — also at <a href="/.well-known/security.txt">/.well-known/security.txt</a>.
           </p>
         </div>
         <nav aria-label="Repositories">
           <h4>Repositories</h4>
           <ul>
-            <li><a href="https://github.com/DangerMouseUK/oss-client">oss-client</a></li>
-            <li><a href="https://github.com/DangerMouseUK/oss-server">oss-server</a></li>
-            <li><a href="https://github.com/DangerMouseUK/oss-core">oss-core</a></li>
-            <li><a href="https://github.com/DangerMouseUK/oss-web">oss-web</a></li>
+            <li><a href="https://github.com/osubspace/oss-client">oss-client</a></li>
+            <li><a href="https://github.com/osubspace/oss-server">oss-server</a></li>
+            <li><a href="https://github.com/osubspace/oss-core">oss-core</a></li>
+            <li><a href="https://github.com/osubspace/oss-web">oss-web</a></li>
           </ul>
         </nav>
         <nav aria-label="Documentation">
           <h4>Read further</h4>
           <ul>
-            <li><a href="https://github.com/DangerMouseUK/oss-client/blob/main/docs/playing.md">Playing</a></li>
-            <li><a href="https://github.com/DangerMouseUK/oss-server/blob/main/docs/interoperability.md">Interoperability</a></li>
-            <li><a href="https://github.com/DangerMouseUK/oss-core/blob/main/docs/protocol/README.md">Protocol</a></li>
-            <li><a href="https://github.com/DangerMouseUK/oss-core/blob/main/docs/conformance.md">Conformance</a></li>
-            <li><a href="https://github.com/DangerMouseUK/oss-server/blob/main/docs/performance.md">Performance</a></li>
+            <li><a href="https://github.com/osubspace/oss-client/blob/main/docs/playing.md">Playing</a></li>
+            <li><a href="https://github.com/osubspace/oss-server/blob/main/docs/interoperability.md">Interoperability</a></li>
+            <li><a href="https://github.com/osubspace/oss-core/blob/main/docs/protocol/README.md">Protocol</a></li>
+            <li><a href="https://github.com/osubspace/oss-core/blob/main/docs/conformance.md">Conformance</a></li>
+            <li><a href="https://github.com/osubspace/oss-server/blob/main/docs/performance.md">Performance</a></li>
           </ul>
         </nav>
       </div>

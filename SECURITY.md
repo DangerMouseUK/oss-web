@@ -11,7 +11,7 @@ this file is short because padding it would misrepresent that.**
 **Use GitHub's private reporting, not a public issue.**
 
 > **Security → Report a vulnerability**, or go straight to
-> <https://github.com/DangerMouseUK/oss-web/security/advisories/new>
+> <https://github.com/osubspace/oss-web/security/advisories/new>
 
 That opens a private thread with the maintainer, visible to nobody else unless
 an advisory is published. If you are unsure whether what you found counts,
@@ -30,9 +30,9 @@ report it privately anyway — deciding that is our job.
 - **The software the site describes.** The client, the server and the shared
   crates have their own security policies, and that is where code
   vulnerabilities belong:
-  [oss-client](https://github.com/DangerMouseUK/oss-client/security/policy) ·
-  [oss-server](https://github.com/DangerMouseUK/oss-server/security/policy) ·
-  [oss-core](https://github.com/DangerMouseUK/oss-core/security/policy)
+  [oss-client](https://github.com/osubspace/oss-client/security/policy) ·
+  [oss-server](https://github.com/osubspace/oss-server/security/policy) ·
+  [oss-core](https://github.com/osubspace/oss-core/security/policy)
 - **Missing hardening headers with no demonstrated impact**, and scanner output
   with no analysis attached. On a static site with no cookies, no accounts and
   no forms, most of that grade of finding has nothing to act on. Tell us what a

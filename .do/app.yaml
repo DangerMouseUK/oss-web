@@ -16,7 +16,7 @@ name: oss-web
 static_sites:
   - name: site
     github:
-      repo: DangerMouseUK/oss-web
+      repo: osubspace/oss-web
       branch: main
       deploy_on_push: true
     source_dir: /public

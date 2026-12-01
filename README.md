@@ -8,9 +8,9 @@ the open so that you can see exactly what it serves.
 
 | Repository | What it is |
 |---|---|
-| [oss-client](https://github.com/DangerMouseUK/oss-client) | The game client |
-| [oss-server](https://github.com/DangerMouseUK/oss-server) | The zone server |
-| [oss-core](https://github.com/DangerMouseUK/oss-core) | Shared protocol, transport, formats, physics and conformance suite |
+| [oss-client](https://github.com/osubspace/oss-client) | The game client |
+| [oss-server](https://github.com/osubspace/oss-server) | The zone server |
+| [oss-core](https://github.com/osubspace/oss-core) | Shared protocol, transport, formats, physics and conformance suite |
 | **oss-web** — you are here | This website |
 
 ## What is in it
@@ -44,7 +44,7 @@ only — the client, the server and the shared crates each have their own, and t
 them.
 
 The screenshots show Continuum's own graphics, which are not this project's work; see the
-[client's asset notes](https://github.com/DangerMouseUK/oss-client/blob/main/assets/classic/README.md).
+[client's asset notes](https://github.com/osubspace/oss-client/blob/main/assets/classic/README.md).
 
 The site mark is the Javelin — ship two, the gold one, a 1997 nod to the F-14 Tomcat. It is
 an original drawing, not a lift of Continuum's sprite: the outline was measured off the
@@ -75,7 +75,7 @@ until the cache expires or is purged. Read the change before pushing it, not aft
 **First time:**
 
 1. Create the app — either `doctl apps create --spec .do/app.yaml`, or in the control panel
-   *Create App → GitHub → DangerMouseUK/oss-web → main* with **Source directories** set to
+   *Create App → GitHub → osubspace/oss-web → main* with **Source directories** set to
    `public`. App Platform detects a static site only from an `index.html` at the root of the
    source directory, so left blank it reports *"No components detected"*. It should then
    offer a **Static Site** with no build command.
@@ -140,7 +140,7 @@ and the app spec — is **MIT**. See [`LICENSE`](LICENSE).
 which are not this project's work. The MIT licence applies to this repository's own files;
 it does not apply to those four images, and nothing here relicenses them or makes any claim
 about what their licence is. The client's
-[asset notes](https://github.com/DangerMouseUK/oss-client/blob/main/assets/classic/README.md)
+[asset notes](https://github.com/osubspace/oss-client/blob/main/assets/classic/README.md)
 say the same about the same artwork.
 
 ---

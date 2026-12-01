@@ -12,11 +12,11 @@
 # Renew it before the date below, and move the date no more than a year
 # ahead each time.
 
-Contact: https://github.com/DangerMouseUK/oss-web/security/advisories/new
+Contact: https://github.com/osubspace/oss-web/security/advisories/new
 Expires: 2027-11-15T00:00:00.000Z
 Preferred-Languages: en
 Canonical: https://osubspace.com/.well-known/security.txt
-Policy: https://github.com/DangerMouseUK/oss-web/blob/main/SECURITY.md
+Policy: https://github.com/osubspace/oss-web/blob/main/SECURITY.md
 
 # The site is a hand-written static site: no backend, no database, no
 # accounts, no forms, no cookies, no analytics and no third-party requests.
@@ -26,8 +26,8 @@ Policy: https://github.com/DangerMouseUK/oss-web/blob/main/SECURITY.md
 # Vulnerabilities in the client, the zone server or the shared crates belong
 # in those repositories, not here:
 #
-#   https://github.com/DangerMouseUK/oss-client/security/policy
-#   https://github.com/DangerMouseUK/oss-server/security/policy
-#   https://github.com/DangerMouseUK/oss-core/security/policy
+#   https://github.com/osubspace/oss-client/security/policy
+#   https://github.com/osubspace/oss-server/security/policy
+#   https://github.com/osubspace/oss-core/security/policy
 #
 # One volunteer maintainer. Acknowledgement within seven days. No bug bounty.
