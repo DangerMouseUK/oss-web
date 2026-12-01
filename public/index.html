@@ -25,7 +25,7 @@
   <meta property="og:image:alt" content="oss-client flying in the bundled zone: two ships among green prizes, with the ship list, radar and energy bar on screen">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="stylesheet" href="/styles.css?v=3">
+  <link rel="stylesheet" href="/styles.css?v=4">
   <script src="/site.js?v=1" defer></script>
 </head>
 <body>
@@ -105,81 +105,88 @@
           <p class="kicker"><b>01</b> Download</p>
           <h2>Ready to run from 0.1.0-dev10, no toolchain needed</h2>
           <p class="section-lede">
-            The programs, ready to run on Windows, macOS and Linux, are available now, starting with
-            the development build 0.1.0-dev10. Each one is a download from its repository's releases
-            page on GitHub, published as a pre-release: unpack it and run it. Everything also builds
-            from source, and the end of this section says how.
+            Every program comes ready to run on Windows, macOS and Linux, starting with the
+            development build 0.1.0-dev10, in two flavours.
+            <strong>Open</strong> is built from the public source and nothing else.
+            <strong>Continuum-capable</strong> is the same program with one component added,
+            supplied by a currently private module, so it can also join zones that require
+            Continuum's encryption. That flavour is <strong>freeware, not open source</strong>.
           </p>
         </header>
-        <div class="cards two downloads" data-reveal>
-          <article class="card">
-            <p class="card-tag">Client</p>
-            <h3>The game client</h3>
-            <p>Log in to a zone and fly, or practise offline. Unpack the whole archive and keep its
-              <code>assets</code> folder beside the program, which reads its graphics and sounds
-              from there.</p>
-            <ul class="chips" aria-label="Platforms">
-              <li>Windows x64</li>
-              <li>macOS Apple Silicon</li>
-              <li>Linux x64</li>
-            </ul>
-            <a class="more" href="https://github.com/osubspace/oss-client/releases">oss-client releases <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="card">
-            <p class="card-tag">Bot</p>
-            <h3>The headless bot</h3>
-            <p>A client with no window, for checking a zone or putting load on one. It is its own
-              archive, <code>oss-bot</code>, on the client's releases page.</p>
-            <ul class="chips" aria-label="Platforms">
-              <li>Windows x64</li>
-              <li>macOS Apple Silicon</li>
-              <li>Linux x64</li>
-            </ul>
-            <a class="more" href="https://github.com/osubspace/oss-client/releases">oss-client releases <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="card">
-            <p class="card-tag">Server</p>
-            <h3>The zone server</h3>
-            <p>Run it with no arguments and it serves its bundled zone on UDP port 5000. The
-              archive also carries <code>oss-biller</code>, a small account database for a zone
-              that wants one.</p>
-            <ul class="chips" aria-label="Platforms">
-              <li>Windows x64</li>
-              <li>macOS Apple Silicon</li>
-              <li>Linux x64</li>
-            </ul>
-            <a class="more" href="https://github.com/osubspace/oss-server/releases">oss-server releases <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="card">
-            <p class="card-tag">Conformance</p>
-            <h3>The conformance tool</h3>
-            <p><code>oss-conformance</code> checks a SubSpace client, server, bot or library,
-              written in any language, against the protocol.</p>
-            <ul class="chips" aria-label="Platforms">
-              <li>Windows x64</li>
-              <li>macOS Apple Silicon</li>
-              <li>Linux x64</li>
-            </ul>
-            <a class="more" href="https://github.com/osubspace/oss-core/releases">oss-core releases <span aria-hidden="true">↗</span></a>
-          </article>
+        <div data-reveal>
+          <table class="dl-table">
+            <caption class="dl-caption">The downloads. Each button opens a releases page on GitHub.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Program</th>
+                <th scope="col">Open <span class="dl-col-note">built from the public source</span></th>
+                <th scope="col" class="dl-cc-col">Continuum-capable <span class="dl-col-note">freeware</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="dl-name">The game client</span>
+                  <span class="dl-what">Unpack the whole archive and keep its <code>assets</code> folder beside the program.</span></th>
+                <td><a class="btn dl-btn" href="https://github.com/osubspace/oss-client/releases">Open <small>oss-client releases <span aria-hidden="true">↗</span></small></a></td>
+                <td><a class="btn dl-btn dl-btn-cc" href="https://github.com/osubspace/oss-freeware/releases">Continuum-capable <small>oss-freeware releases <span aria-hidden="true">↗</span></small></a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="dl-name">The headless bot</span>
+                  <span class="dl-what">A client with no window, for checking a zone or putting load on one.</span></th>
+                <td><a class="btn dl-btn" href="https://github.com/osubspace/oss-client/releases">Open <small>oss-client releases <span aria-hidden="true">↗</span></small></a></td>
+                <td><a class="btn dl-btn dl-btn-cc" href="https://github.com/osubspace/oss-freeware/releases">Continuum-capable <small>oss-freeware releases <span aria-hidden="true">↗</span></small></a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="dl-name">The zone server</span>
+                  <span class="dl-what">Serves its bundled zone on UDP port 5000. Both flavours carry <code>oss-biller</code>, the open program.</span></th>
+                <td><a class="btn dl-btn" href="https://github.com/osubspace/oss-server/releases">Open <small>oss-server releases <span aria-hidden="true">↗</span></small></a></td>
+                <td><a class="btn dl-btn dl-btn-cc" href="https://github.com/osubspace/oss-freeware/releases">Continuum-capable <small>oss-freeware releases <span aria-hidden="true">↗</span></small></a></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="dl-name">The conformance tool</span>
+                  <span class="dl-what">Checks a SubSpace client, server, bot or library against the protocol.</span></th>
+                <td><a class="btn dl-btn" href="https://github.com/osubspace/oss-core/releases">Open <small>oss-core releases <span aria-hidden="true">↗</span></small></a></td>
+                <td><span class="dl-none">Open only</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="fine dl-platforms">On the releases page, pick the file whose name ends in
+            <code>windows-x64</code>, <code>macos-arm64</code> (Apple Silicon) or <code>linux-x64</code>.
+            There is no build for Intel Macs.</p>
         </div>
         <aside class="status todo prerelease" data-reveal>
           <h3><span class="led" aria-hidden="true"></span>These are development builds</h3>
-          <p>Every download, from 0.1.0-dev10 on, is a <strong>pre-release</strong>: early, changing from one
-            build to the next, and certain to have bugs. When you find one, please report it in
-            the GitHub issues of the repository the program came from —
+          <p>Every download, from 0.1.0-dev10 on and in both flavours, is a <strong>pre-release</strong>:
+            early, changing from one build to the next, and certain to have bugs. When you find one,
+            please report it in the GitHub issues of the repository the program came from —
             <a href="https://github.com/osubspace/oss-client/issues">client and bot</a> ·
             <a href="https://github.com/osubspace/oss-server/issues">server</a> ·
-            <a href="https://github.com/osubspace/oss-core/issues">conformance tool</a>.
+            <a href="https://github.com/osubspace/oss-core/issues">conformance tool</a> ·
+            <a href="https://github.com/osubspace/oss-freeware/issues">Continuum-capable downloads</a>.
             A security problem goes privately instead; <a href="#contribute">Contribute</a> says how.</p>
           <p>The programs are not code-signed yet, so Windows and macOS may warn you before the
-            first run. Each releases page lists a
-            <code>SHA256SUMS.txt</code> to check your download against. There is no build for Intel Macs.</p>
+            first run. That is because they are new and unsigned, not because of anything found in
+            them. Please do not switch off your antivirus for them. Each releases page lists a
+            <code>SHA256SUMS.txt</code> to check your download against.</p>
+          <details class="verify">
+            <summary>Check that a Continuum-capable download is genuine</summary>
+            <p>The only official downloads of that flavour are on its
+              <a href="https://github.com/osubspace/oss-freeware/releases">releases page</a>.
+              Each release's checksum file is signed with this key, fingerprint
+              <code>SHA256:1D6F/oNmUflIGE2mC4sN8waEjkLkzijo+DCbREoXleE</code>:</p>
+            <div class="term" data-copy>
+              <div class="term-bar"><span>Public key</span></div>
+              <pre><code>oss-freeware namespaces="file" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL30IX9bYJ2UU9v5jhY7r+o5/k0jK1ou5zMXYv7A1mAH</code></pre>
+            </div>
+            <p>The <a href="https://github.com/osubspace/oss-freeware#check-that-a-download-is-genuine">oss-freeware README</a>
+              shows how to check a download with it on Windows, macOS and Linux.</p>
+          </details>
         </aside>
         <p class="fine downloads-alt">
           Rather build it yourself? Everything here also builds from source with a Rust toolchain —
           <a href="#play">the client</a>, <a href="#zone">the server</a> and
-          <a href="#build">the conformance tool</a> each say how.
+          <a href="#build">the conformance tool</a> each say how. Building the source gives you
+          the open flavour.
         </p>
       </div>
     </section>
@@ -547,14 +554,18 @@
               <code>oss-server</code> only if that cipher module is supplied separately. Zones that
               accept the SubSpace-era cipher — including ASSS and the original server — and OpenSec
               zones are reachable. The security path is a trait, so a build that supplies its own cipher
-              needs nothing here to change.</p>
+              needs nothing here to change.
+              A Continuum-capable flavour of the client, bot and server, with that piece supplied by a
+              private module, is published separately as freeware at
+              <a href="https://github.com/osubspace/oss-freeware">oss-freeware</a>; nothing built
+              from these repositories is that flavour.</p>
           </article>
           <article class="status todo" data-reveal>
             <h3><span class="led" aria-hidden="true"></span>Not done yet</h3>
             <ul class="todo-list">
               <li><strong>A stable release.</strong> The <a href="#download">downloads</a>, from
-                0.1.0-dev10 on, are development builds, published as pre-releases, and none of them is
-                signed yet. The server's container image is not published to a registry, and nothing is on crates.io.</li>
+                0.1.0-dev10 on, are development builds, published as pre-releases, and none of the
+                programs is code-signed yet. The server's container image is not published to a registry, and nothing is on crates.io.</li>
               <li><strong>A browser build.</strong> The renderer is kept WebGPU-compatible and the
                 core crates build for WebAssembly, but the client is not built or tested there.</li>
               <li><strong>A crowd.</strong> It has been played against the original server software
@@ -594,6 +605,7 @@
           <a href="https://github.com/osubspace/oss-client/blob/main/SECURITY.md">client</a> ·
           <a href="https://github.com/osubspace/oss-server/blob/main/SECURITY.md">server</a> ·
           <a href="https://github.com/osubspace/oss-core/blob/main/SECURITY.md">core</a> ·
+          <a href="https://github.com/osubspace/oss-freeware/security">Continuum-capable downloads</a> ·
           <a href="https://github.com/osubspace/oss-web/blob/main/SECURITY.md">this website</a>.
         </p>
       </div>
@@ -611,6 +623,8 @@
           <p>
             Code: <a href="https://github.com/osubspace/oss-core/blob/main/LICENSE">MIT</a> (oss-core) and
             <a href="https://github.com/osubspace/oss-client/blob/main/LICENSE">GPL-2.0-or-later</a> (oss-client, oss-server).
+            The Continuum-capable downloads are freeware under
+            <a href="https://github.com/osubspace/oss-freeware/blob/main/LICENSE">their own licence</a>, not open source.
             The source of this website is at
             <a href="https://github.com/osubspace/oss-web">github.com/osubspace/oss-web</a>.
             A security problem with the site itself goes to
@@ -625,6 +639,7 @@
             <li><a href="https://github.com/osubspace/oss-server">oss-server</a></li>
             <li><a href="https://github.com/osubspace/oss-core">oss-core</a></li>
             <li><a href="https://github.com/osubspace/oss-web">oss-web</a></li>
+            <li><a href="https://github.com/osubspace/oss-freeware">oss-freeware</a> (downloads only)</li>
           </ul>
         </nav>
         <nav aria-label="Documentation">

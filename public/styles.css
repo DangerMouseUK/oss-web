@@ -510,3 +510,43 @@ figcaption code, figcaption kbd { font-size: .85em; }
 @media (prefers-contrast: more) {
   :root { --line: #3a4662; --line-strong: #5a6a90; --muted: #b6bfce; --text-dim: #e6eaf2; }
 }
+
+/* ---------- download table and the key fold-out ---------- */
+/* the download table: programs down the side, the two flavours across */
+.dl-table { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
+.dl-caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.dl-table th, .dl-table td { padding: 18px 22px; border-top: 1px solid var(--line); text-align: left; vertical-align: middle; font-weight: 400; }
+.dl-table thead th { border-top: 0; background: var(--surface-2); font: 600 .7rem/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--text); padding-top: 14px; padding-bottom: 14px; }
+.dl-table thead .dl-cc-col { color: var(--gold); }
+.dl-col-note { display: block; color: var(--muted); letter-spacing: .06em; text-transform: none; font-weight: 500; }
+.dl-table tbody th { width: 48%; }
+.dl-table td { width: 26%; }
+.dl-name { display: block; color: #fff; font: 650 1.05rem/1.3 var(--display); letter-spacing: -.01em; }
+.dl-what { display: block; margin-top: .3em; font-size: .92rem; line-height: 1.5; color: var(--text-dim); }
+.dl-btn { width: 100%; flex-direction: column; gap: 0; min-height: 52px; padding: 7px 16px; line-height: 1.25; }
+.dl-btn small { font: 500 .74rem/1.3 var(--mono); color: var(--muted); }
+.dl-btn-cc { border-color: rgb(245 197 85 / .4); color: var(--gold); }
+.dl-btn-cc:hover { border-color: var(--gold); color: var(--gold); }
+.dl-none { display: block; text-align: center; font: 500 .8rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.dl-platforms { margin: 16px 0 0; }
+
+/* the key check, folded into the development-builds note */
+.verify { margin-top: 1.2em; padding-top: 1.1em; border-top: 1px solid var(--line); }
+.verify summary { cursor: pointer; color: #fff; font-weight: 650; }
+.verify summary:hover { color: var(--gold); }
+.verify[open] summary { margin-bottom: 1em; }
+.verify code { white-space: normal; overflow-wrap: anywhere; }
+.verify .term pre { white-space: pre-wrap; word-break: break-all; }
+
+@media (max-width: 760px) {
+  .dl-table thead { display: none; }
+  .dl-table, .dl-table tbody, .dl-table tr, .dl-table th, .dl-table td { display: block; width: auto; }
+  .dl-table tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; padding: 18px; border-top: 1px solid var(--line); }
+  .dl-table tbody tr:first-child { border-top: 0; }
+  .dl-table th, .dl-table td { padding: 0; border: 0; }
+  .dl-table tbody th, .dl-table td { width: auto; }
+  .dl-table tbody th { grid-column: 1 / -1; margin-bottom: 4px; }
+  .dl-btn { padding: 7px 8px; white-space: normal; text-align: center; }
+  .dl-btn small { font-size: .7rem; }
+  .dl-none { display: grid; place-items: center; height: 100%; border: 1px dashed var(--line-strong); border-radius: 10px; }
+}
